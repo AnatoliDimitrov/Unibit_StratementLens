@@ -1,0 +1,5 @@
+{
+  "name": "StatementLens OCR",
+  "description": "Extract transactions from bank statements (PDF/Images) into CSV format using Gemini AI.",
+  "requestFramePermissions": []
+}
